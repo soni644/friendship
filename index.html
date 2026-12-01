@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#050407">
+  <title>TO MY MUENII ♡</title>
+  <meta property="og:title" content="TO MY MUENII ♡">
+  <meta property="og:description" content="A little reminder of how special you are to me.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💛</text></svg>">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div id="emojis" aria-hidden="true"></div>
+
+  <div id="intro" class="intro-screen">
+    <p class="eyebrow">✦ a gift, just for you ✦</p>
+    <h1 class="foil">TO MY<br>MUENII</h1>
+    <p class="tagline">A little reminder of how special you are to me.</p>
+    <div class="envelope" aria-hidden="true">
+      <div class="e-back"></div>
+      <div class="e-letter">you are loved</div>
+      <div class="e-front"></div>
+      <div class="e-flap"></div>
+      <div class="e-heart">♥</div>
+    </div>
+    <button id="openBtn" class="btn" type="button">OPEN YOUR SURPRISE ♡</button>
+  </div>
+
+  <div id="site" hidden>
+    <nav class="nav glass" aria-label="Sections">
+      <a href="#friendship">Us</a><a href="#memories">Memories</a><a href="#love">Love</a><a href="#letter">Letter</a><a href="#timeline">Timeline</a><a href="#surprise">Surprise</a><a href="#notes">Your note</a>
+    </nav>
+    <main>
+      <section id="friendship" class="section reveal">
+        <p class="eyebrow">✦ our friendship ✦</p>
+        <h2 class="foil">Some People Make Life More Beautiful...</h2>
+        <div class="glass ring message">
+          <p id="typed">Of all the people life could have brought my way, I'm so grateful it brought you. Thank you for being my person, for showing up, for checking on me and for making friendship feel like something safe and genuine. You might not realize how much your presence means to me, but I hope this little website reminds you.</p>
+          <span class="signature">— always, your girl 💛</span>
+        </div>
+      </section>
+
+      <section id="memories" class="section wide reveal">
+        <p class="eyebrow">✦ our memories ✦</p>
+        <h2 class="foil">Frames Full Of Us</h2>
+        <p class="hint">Tap a picture or video to open it ✨</p>
+        <div id="gallery" class="collage"></div>
+      </section>
+
+      <section id="love" class="section wide reveal">
+        <p class="eyebrow">✦ tap each card ✦</p>
+        <h2 class="foil">Things I Love About Our Friendship</h2>
+        <div id="cards" class="cards"></div>
+      </section>
+
+      <section id="letter" class="section reveal">
+        <p class="eyebrow">✦ sealed with love ✦</p>
+        <h2 class="foil">A Letter From My Heart</h2>
+        <article class="paper">
+          <p class="greeting">Dear Muenii,</p>
+          <p>I don't think words will ever fully explain how much I appreciate having you in my life.</p>
+          <p>Thank you for always showing up, for being present, for checking on me and for making this friendship something I genuinely treasure.</p>
+          <p>Thank you for all the little things, the conversations, the laughter, the memories and even the ordinary moments that become special simply because you're part of them.</p>
+          <p>I may not always say it, but I notice your effort. I appreciate your consistency. I appreciate YOU.</p>
+          <p>I hope life gives you the same kindness and happiness that you bring into the lives of the people around you.</p>
+          <p>No matter where life takes us, I hope we never lose this beautiful friendship.</p>
+          <p>I'm lucky to call you my best friend.</p>
+          <p class="sign">With so much love,<br>Your girl. ♡</p>
+        </article>
+      </section>
+
+      <section id="timeline" class="section wide reveal">
+        <p class="eyebrow">✦ our little timeline ✦</p>
+        <h2 class="foil">Chapters Of Us</h2>
+        <ol id="line" class="timeline"></ol>
+      </section>
+
+      <section id="surprise" class="section finale reveal">
+        <button id="bigHeart" class="big-heart" type="button" aria-label="Send love">
+          <svg viewBox="0 0 100 90" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d6"/><stop offset=".45" stop-color="#e8c675"/><stop offset=".75" stop-color="#a87b2c"/><stop offset="1" stop-color="#f3da98"/></linearGradient></defs><path fill="url(#g)" d="M50 86C20 64 4 47 4 28 4 14 15 4 28 4c9 0 17 5 22 13C55 9 63 4 72 4c13 0 24 10 24 24 0 19-16 36-46 58z"/></svg>
+        </button>
+        <p class="hint">Tap my heart</p>
+        <h2 class="foil huge">IF I HAD TO CHOOSE AGAIN, I'D STILL CHOOSE YOU.</h2>
+        <p class="thanks"><span>Thank you for being my Muenii.</span><span>Thank you for being my friend.</span><span>Thank you for always showing up.</span></p>
+      </section>
+
+      <section id="notes" class="section reveal">
+        <p class="eyebrow">✦ your turn ✦</p>
+        <h2 class="foil">Leave Me A Little Love Note</h2>
+        <form id="noteForm" class="glass ring note-form">
+          <label for="noteName">Your name</label>
+          <input id="noteName" maxlength="40" value="Muenii" required>
+          <label for="noteMessage">How did this make you feel?</label>
+          <textarea id="noteMessage" rows="5" maxlength="1000" placeholder="Dear friend..." required></textarea>
+          <button id="sendBtn" class="btn" type="submit">SEND MY NOTE ♡</button>
+          <p id="noteStatus" class="status" role="status"></p>
+        </form>
+        <div id="notesList" class="notes-list" aria-live="polite"></div>
+      </section>
+    </main>
+    <footer>Made with so much love, for Muenii 🫶🏽</footer>
+    <button id="musicBtn" class="fab music" type="button" aria-pressed="false" aria-label="Play music">▶ Music</button>
+    <button id="topBtn" class="fab top" type="button" aria-label="Back to top">↑</button>
+  </div>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lb lb-close" type="button" aria-label="Close">×</button>
+    <button class="lb lb-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure><img id="lbImg" alt=""><video id="lbVideo" controls playsinline hidden></video><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb lb-next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="config.js"></script>
+  <script src="local-content.js"></script>
+  <script src="effects.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+  <title>Memory Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{overflow:auto}main{max-width:46rem;margin:0 auto;padding:2rem 1.1rem 5rem}h1{font:700 2rem var(--display);text-align:center;margin-bottom:1.5rem}
+    .box{padding:1.4rem;border-radius:20px;margin-bottom:1.5rem}.box h2{font-size:1.3rem;margin-bottom:1rem;color:var(--gold)}
+    .item{display:flex;gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}.item img{width:90px;height:110px;object-fit:cover;border-radius:8px;flex-shrink:0}
+    .item>div{flex:1;min-width:0}.item input,.item textarea{margin-bottom:.5rem}.item p{white-space:pre-wrap;overflow-wrap:anywhere}
+    .btn{animation:none;padding:.8rem 1.4rem}.btn::after{display:none}
+    .small{background:none;border:1px solid var(--gold);color:var(--champ);border-radius:99px;padding:.4rem 1rem;margin:0 .4rem .3rem 0;cursor:pointer}
+    #msg{position:sticky;top:0;z-index:5;text-align:center;background:var(--gold);color:#241804;border-radius:10px;padding:.5rem;margin-bottom:1rem}#msg:empty{display:none}
+  </style>
+</head>
+<body>
+<main>
+  <h1 class="foil">Memory Studio</h1>
+  <p id="msg" role="status"></p>
+  <section id="setup" class="box glass" hidden><h2>Connect Supabase first</h2><p>Follow the steps in README.md, then paste your Project URL and publishable key into config.js.</p></section>
+  <form id="login" class="box glass" hidden>
+    <h2>Private sign in</h2>
+    <label for="email">Email</label><input id="email" type="email" autocomplete="username" required>
+    <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required>
+    <button class="btn">SIGN IN</button>
+  </form>
+  <div id="panel" hidden>
+    <p style="text-align:right;margin-bottom:1rem"><a class="small" href="index.html" target="_blank" rel="noopener">View website</a><button id="logout" class="small" type="button">Sign out</button></p>
+    <form id="upload" class="box glass">
+      <h2>Add photos and videos</h2>
+      <label for="files">Pictures, or videos (MP4 works best, up to 50 MB each)</label><input id="files" type="file" accept="image/*,video/mp4,video/webm,video/quicktime" multiple required>
+      <label for="caption">Caption (you can edit each one later)</label><input id="caption" maxlength="120" placeholder="A moment worth keeping">
+      <button class="btn">UPLOAD</button>
+    </form>
+    <section class="box glass"><h2>Your photos and videos</h2><p>Lower order numbers appear first.</p><div id="photoList"></div></section>
+    <form id="memory" class="box glass">
+      <h2 id="memoryHeading">Add a timeline memory</h2>
+      <label for="mDate">Date (optional)</label><input id="mDate" type="date">
+      <label for="mTitle">Title</label><input id="mTitle" maxlength="100" required>
+      <label for="mDesc">Description</label><textarea id="mDesc" rows="4" maxlength="1000"></textarea>
+      <label for="mFile">Photo (optional; choosing one replaces the old one)</label><input id="mFile" type="file" accept="image/*">
+      <button class="btn">SAVE MEMORY</button> <button id="cancelEdit" class="small" type="button" hidden>Cancel editing</button>
+    </form>
+    <section class="box glass"><h2>Timeline memories</h2><div id="memoryList"></div></section>
+    <section class="box glass"><h2>Notes received</h2><div id="noteList"></div></section>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
